@@ -1,0 +1,20 @@
+<h2>🎯 Streaming Missions</h2>
+<p style="color:#7A748E">Complete missions, upload screenshot proof & earn points.</p>
+
+<div class="card">
+  <h3>➕ Add New Mission</h3>
+  <input id="mTitle" placeholder="Ex: Dynamite - 30 Min Stream Party" />
+  <input id="mLink" placeholder="YouTube Link - https://youtu.be/..." />
+  <select id="mType"><option>MV Stream</option><option>Video / Run BTS</option><option>Live Stream</option><option>Shorts</option></select>
+  <button class="btn-purple" onclick="addMission()">+ Add Mission</button>
+</div>
+
+<div class="card upload-box">
+  <h3>📸 Verify Your Stream</h3>
+  <p style="font-size:13px;color:#666">Upload YouTube screenshot. System will check New / Same / Copied.</p>
+  <input type="file" id="ssInput" accept="image/*" hidden onchange="checkScreenshot(this)" />
+  <button class="btn-purple" onclick="document.getElementById('ssInput').click()">Upload Screenshot</button>
+  <div id="ssStatus" style="margin-top:12px;font-size:14px"></div>
+</div>
+
+<div id="missionList"></div>
