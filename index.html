@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PurpleSync - Stream Together</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div id="app">
+    <header class="topbar">
+      <div class="logo">💜 <b>Purple</b>Sync</div>
+      <div class="top-actions">
+        <span class="coin">🪙 <b id="totalPoints">0</b> Points</span>
+        <img src="https://i.pravatar.cc/80?img=47" class="avatar" onclick="go('profile')" />
+      </div>
+    </header>
+
+    <main id="page-container"></main>
+
+    <nav class="bottom-nav">
+      <button onclick="go('welcome')">🏠<span>Home</span></button>
+      <button onclick="go('missions')">🎯<span>Missions</span></button>
+      <button class="fab-center" onclick="go('missions')">+</button>
+      <button onclick="go('music')">🎵<span>Music</span></button>
+      <button onclick="go('profile')">👤<span>Profile</span></button>
+    </nav>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
